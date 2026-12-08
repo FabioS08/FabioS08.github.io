@@ -61,6 +61,11 @@ const repoConfig = {
         priority: 1
     },
 
+    "Leetcode_Study_System": {
+        cover: "data/Repo%20Cover/Leetcode_Study_System.jpeg", 
+        priority: 1
+    },
+
     // TODO -> Add here the new repo info
 
     "FabioS08": { 
